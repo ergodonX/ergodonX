@@ -1,27 +1,43 @@
-# ergodon
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="ergodon" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</p>
 
-I build independent AI systems and free tools for self-study.
+## Flagship: Zero University (Class of 2027)
 
-## Currently Building
-
-### [Zero University](https://zerouni.study) • Class of 2027
-
-An independent, open-source self-study library. Each 12-month roadmap pairs free textbooks and AI tutor prompts with a project for every month.
+An independent, open-source self-study library. Every roadmap runs 12 months and pairs free textbooks and AI tutor prompts with one hands-on project per month.
 
 [![Zero University Class of 2027, 55 free career roadmaps](https://zerouni.study/og-image.png)](https://zerouni.study)
 
-**55** career roadmaps · **660** monthly hands-on projects · **$0** tuition · no login required
+| Faculty | Tracks | What you ship |
+| :--- | ---: | :--- |
+| Technology | 17 | AI engineering, agents, security, data, forensics |
+| Finance | 7 | Quant trading, risk, valuation, markets |
+| Business | 15 | Startups, GTM, product, operations, law |
+| Creative | 16 | Design, writing, video, brand, psychology |
+| **Total** | **55** | **660 monthly deliverables** |
 
-40,000+ opened in the first 24 hours.
+Each track includes AI tutor prompts, free open textbooks and repos, and a project for every month. No login, no paywall, $0 tuition.
 
-[Open the library](https://zerouni.study) · [View source](https://github.com/ergodonX/zero-university)
+[zerouni.study](https://zerouni.study) · [source: ergodonX/zero-university](https://github.com/ergodonX/zero-university)
 
-## Focus
+## Ship Log
 
-- AI engineering and agent workflows
-- Structured systems for self-study
-- Fast static web tools
+| Version | Date | Notes |
+| :--- | :--- | :--- |
+| `v1.1` | Dec 29, 2026 | Added AI Researcher, Digital Forensics, GTM Engineer, Corporate Lawyer, and Behavioral Psychologist (55 total tracks) |
+| `v1.0` | Dec 28, 2026 | Launched Zero University with 50 tracks and 600 projects; 40,000+ opened in 24h |
+| `next` | In progress | Expanding toward 100 tracks + open-source AI agent utilities |
 
-## Links
+## How I Build
 
-[zerouni.study](https://zerouni.study) · [x.com/ergodonx](https://x.com/ergodonx)
+- Ship fast, keep it static and zero-bloat
+- Real deliverables over passive courses or useless certificates
+- Free by default, no accounts or paywalls
+
+---
+
+[zerouni.study](https://zerouni.study) · [x.com/ergodonx](https://x.com/ergodonx) · [github.com/ergodonX/zero-university](https://github.com/ergodonX/zero-university)
