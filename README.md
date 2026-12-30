@@ -42,6 +42,6 @@ Each track includes AI tutor prompts, free open textbooks and repos, and a proje
 
 [zerouni.study](https://zerouni.study) · [x.com/ergodonx](https://x.com/ergodonx) · [github.com/ergodonX/zero-university](https://github.com/ergodonX/zero-university)
 
-## Community Support
+## Official Token (`ZEROUNI`)
 
-Zero University is and stays free ($0 tuition). A community-launched token (`ZEROUNI`, Solana CA: `UzbwMVNcGSurJ2uJm6Qh7PXjj6TMFKiDgEwZxNppump`) routes creator fees to support ongoing development and new tracks. Not launched by me and not financial advice.
+Zero University is and stays free ($0 tuition). Official dev token: **`ZEROUNI`** · Solana CA: `BKG6cXTgCXycd4tw5LuS1hMsTrBXm4FXMDpL4TZcpump` · [pump.fun](https://pump.fun/coin/BKG6cXTgCXycd4tw5LuS1hMsTrBXm4FXMDpL4TZcpump)
