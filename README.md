@@ -41,6 +41,3 @@ Each track includes AI tutor prompts, free open textbooks and repos, and a proje
 ---
 
 [zerouni.study](https://zerouni.study) · [x.com/ergodonx](https://x.com/ergodonx) · [github.com/ergodonX/zero-university](https://github.com/ergodonX/zero-university)
-
-## Official Token (`ZEROUNI`)
-
